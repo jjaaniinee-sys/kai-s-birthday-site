@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for kai ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- floating stars -->
+<div class="starfield" aria-hidden="true">
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+</div>
+
+<main class="page">
+
+    <!-- page 1: envelope -->
+    <section class="screen active intro" id="intro">
+
+        <div class="envelope-wrapper">
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-preview">
+                    <span>nice ka ♡</span>
+                </div>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+
+            </div>
+        </div>
+
+        <button class="main-button" id="openButton">
+            click here
+        </button>
+
+    </section>
+
+
+    <!-- page 2: troll picture -->
+    <section class="screen content-page" id="trollPage">
+
+        <div class="picture-frame troll-frame">
+            <img src="troll.webp" alt="a surprise picture">
+        </div>
+
+        <h2 class="cream-text">
+            joke ra, kani pislita diay HAHAHA
+        </h2>
+
+        <button class="main-button next-button" data-next="birthdayPage">
+            next →
+        </button>
+
+    </section>
+
+
+    <!-- page 3: birthday picture -->
+    <section class="screen content-page" id="birthdayPage">
+
+        <div class="picture-frame birthday-frame">
+            <img src="birthday-roblox.webp" alt="our roblox birthday memory">
+        </div>
+
+        <h1 class="cream-text">happy birthday bae! ♡</h1>
+
+        <button class="main-button next-button" data-next="calendarPage">
+            next →
+        </button>
+
+    </section>
+
+
+    <!-- page 4: calendar -->
+    <section class="screen content-page" id="calendarPage">
+
+        <h2 class="cream-text">save the date ♡</h2>
+
+        <div class="calendar-card">
+
+            <h2>december 2026</h2>
+
+            <div class="calendar-grid calendar-days">
+                <span>sun</span>
+                <span>mon</span>
+                <span>tue</span>
+                <span>wed</span>
+                <span>thu</span>
+                <span>fri</span>
+                <span>sat</span>
+            </div>
+
+            <div class="calendar-grid calendar-dates">
+                <span></span>
+                <span></span>
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+
+                <span>6</span>
+                <span>7</span>
+                <span>8</span>
+                <span>9</span>
+                <span>10</span>
+                <span>11</span>
+                <span>12</span>
+
+                <span>13</span>
+                <span>14</span>
+                <span>15</span>
+                <span>16</span>
+                <span>17</span>
+                <span>18</span>
+                <span>19</span>
+
+                <span class="special-date">20 ♡</span>
+                <span>21</span>
+                <span>22</span>
+                <span>23</span>
+                <span>24</span>
+                <span>25</span>
+                <span>26</span>
+
+                <span>27</span>
+                <span>28</span>
+                <span>29</span>
+                <span>30</span>
+                <span>31</span>
+            </div>
+
+            <p class="calendar-note">a little date to remember ♡</p>
+
+        </div>
+
+        <button class="main-button next-button" data-next="giftsPage">
+            what's next? →
+        </button>
+
+    </section>
+
+
+    <!-- page 5: gift selection -->
+    <section class="screen content-page" id="giftsPage">
+
+        <h1 class="cream-text">these are...</h1>
+
+        <p class="gift-subtitle">special gifts for u! ♡</p>
+
+        <div class="gift-buttons">
+
+            <button class="gift-button next-button" data-next="musicPage">
+                <span class="gift-icon">♫</span>
+                music
+            </button>
+
+            <button class="gift-button next-button" data-next="letterPage">
+                <span class="gift-icon">✉</span>
+                letter
+            </button>
+
+            <button class="gift-button next-button" data-next="cakePage">
+                <span class="gift-icon">🎂</span>
+                cake
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- music page -->
+    <section class="screen content-page music-page" id="musicPage">
+
+        <p class="small-label">a little something for u</p>
+
+        <h2 class="cream-text">press play, maybe?</h2>
+
+        <div class="spotify-container">
+
+            <iframe
+                src="https://open.spotify.com/embed/track/5d9Rka4T0szdC1MobhtXrV?utm_source=generator"
+                width="100%"
+                height="152"
+                frameborder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+        <div class="lyrics-container">
+
+            <h2 class="cream-text">this part ♡</h2>
+
+            <div class="lyrics-card">
+
+                <p class="lyrics-text">
+                    Mm grabe kasi kung pano mo 'ko itahan
+Kapag napupuno na'ko
+Sa ingay ng paligid ikaw ang aking
+Katahimikan
+Paninindigan kita oo
+Mamahalin kitang buong buo
+Kahit sa pagtanda ako'y sa'yo ♡
+                </p>
+
+            </div>
+
+        </div>
+
+        <button class="main-button next-button" data-next="giftsPage">
+            back to gifts
+        </button>
+
+    </section>
+
+
+    <!-- letter page -->
+    <section class="screen content-page letter-page" id="letterPage">
+
+        <h2 class="cream-text">happy 23rd birthday, bae! ♡</h2>
+
+        <div class="letter-card">
+
+            <p>
+                i know it's probably just an ordinary day for you,
+                pero dili para nako. it's another year of your
+                existence, which means another year for me to
+                get to know you even more.
+            </p>
+
+            <p>
+                we've only known each other for a short time,
+                but i hope we get to make more memories together.
+                dili nako ni tas-on kay kabalo ko motapol kag basa
+                BWHAHAHAHA.
+            </p>
+
+            <p>
+                anyway, enjoy your day, boi! you deserve all the
+                good things. happy birthday again! ♡
+            </p>
+
+            <div class="letter-signature">
+                from, nana ♡
+            </div>
+
+            <div class="secret-area">
+
+                <button class="secret-heart" id="secretHeart" aria-label="secret message">
+                    ♥
+                </button>
+
+                <div class="secret-message" id="secretMessage">
+                    <p>
+                        congrats, imo nakit-an ang secret button,
+                        i will give u a kiss :p
+
+                        tingbon lang nako ang binirthdayhan og pinaskohan BAWHAWAAHAW
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="main-button next-button" data-next="giftsPage">
+            back to gifts
+        </button>
+
+    </section>
+
+
+    <!-- cake page -->
+    <section class="screen content-page cake-page" id="cakePage">
+
+        <h2 class="cream-text cake-title">cake ♡</h2>
+
+        <div class="photo-grid">
+
+            <div class="photo-card photo-one">
+                <img src="cake-1.webp" alt="our roblox memory">
+            </div>
+
+            <div class="photo-card photo-two">
+                <img src="cake-2.webp" alt="our roblox memory">
+            </div>
+
+            <div class="photo-card photo-three">
+                <img src="cake-3.webp" alt="our roblox memory">
+            </div>
+
+            <div class="photo-card photo-four">
+                <img src="cake-4.webp" alt="our roblox memory">
+            </div>
+
+        </div>
+
+        <p class="memories-caption">our kaboang memories AHHAHA</p>
+
+        <button class="main-button next-button" data-next="giftsPage">
+            back to gifts
+        </button>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
